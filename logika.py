@@ -12,6 +12,7 @@ Fungsi hitung_rekap() ditulis Intan (memakai atribut .fasilitas dan .status).
 from validasi import validasi_input
 
 # Tuple: data tetap yang tidak boleh berubah
+# Dirapihkan oleh Alvarrel
 STATUS_VALID = ("Menunggu", "Diproses", "Selesai")
 
 

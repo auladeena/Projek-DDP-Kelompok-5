@@ -1,3 +1,4 @@
+#Dirapihkan Oleh Intan
 def hitung_rekap(daftar_laporan):
     """Menghitung total laporan, rekap per status, dan rekap per fasilitas.
     Mendukung list berisi objek laporan (punya .status dan .fasilitas)

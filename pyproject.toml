@@ -1,0 +1,19 @@
+[project]
+name = "projek-ddp-zidan-dan-varel"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "auladeena", email = "auladinarizkia278@gmail.com" }
+]
+requires-python = ">=3.13.1"
+dependencies = [
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+projek-ddp-zidan-dan-varel = "projek_ddp_zidan_dan_varel:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"

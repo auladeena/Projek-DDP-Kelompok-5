@@ -1,4 +1,4 @@
-
+# Modul Validasi Input
 def validasi_input(nama, fasilitas, lokasi, deskripsi):
     daftar_fasilitas = [
         "AC",
